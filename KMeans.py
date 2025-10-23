@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from sklearn.cluster import KMeans
 
 data={
-    "Customer" : ["Shafqat Ullah", "Muhammad Hamza", "Muhammad Yaman", "Muhammad Furqan", "Shafiq Jan"],
+    "Customer" : ["Shafqat Ullah", "Muhammad Hamza", "Muhammad Aman", "Muhammad Awais", "Shafiq Jan"],
     "Income":["30000-50000", "55000-70000", "100000-120000", "10000-15000","8000-9000"],
     "Spending": [10000,20000, 50000,500,300]
 }
